@@ -1,0 +1,8 @@
+*.st linguist-language=IEC-61131-3
+*.cpp linguist-language=C++
+*.ino linguist-language=C++
+*.py linguist-language=Python
+*.js linguist-language=JavaScript
+*.sql linguist-language=SQL
+*.html linguist-language=HTML
+*.css linguist-language=CSS
