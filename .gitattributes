@@ -1,4 +1,5 @@
-*.st linguist-language=IEC-61131-3
+*.st linguist-detectable=false
+*.scl linguist-detectable=false
 *.cpp linguist-language=C++
 *.ino linguist-language=C++
 *.py linguist-language=Python
